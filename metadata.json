@@ -1,0 +1,6 @@
+{
+  "name": "Smart Question Maker BD",
+  "description": "AI-powered Bangladeshi National Curriculum (Classes 1-12) question paper maker, question bank, and PDF/print studio with Bangla & English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
